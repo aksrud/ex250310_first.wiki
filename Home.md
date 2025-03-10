@@ -1,7 +1,7 @@
 Welcome to the ex250310_first wiki!
 
 [[c주요 문법 정리]]
-[c언어 주요 문법 정리합니다. 제발 확인해 주세요~]()
+[c언어 주요 문법 정리합니다. 제발 확인해 주세요~](https://github.com/aksrud/ex250310_first/wiki/c%EC%A3%BC%EC%9A%94-%EB%AC%B8%EB%B2%95-%EC%A0%95%EB%A6%AC)
 
 [클릭하면 다음으로 이동함.](https://www.daum.net)
 
